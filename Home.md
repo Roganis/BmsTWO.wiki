@@ -3,10 +3,6 @@ BmsTWO is a continuation fork of **BmsONE**, an editor for
 features added in the BmsTWO fork — what they do, how to use them, and a short
 note on how each is implemented.
 
-> These pages are maintained in the repository under [`docs/`](https://github.com/Roganis/BmsTWO/tree/master/docs)
-> and mirrored to the GitHub wiki. Edit the files in `docs/` and the wiki is
-> updated from them.
-
 ## Contents
 
 * **[Editing & Navigation](Editing-and-Navigation)** — copy/paste, fill, bar
