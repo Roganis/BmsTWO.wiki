@@ -1,5 +1,3 @@
-# BmsTWO Wiki
-
 BmsTWO is a continuation fork of **BmsONE**, an editor for
 [bmson](https://bmson.nekokan.dyndns.info/) charts. This wiki documents the
 features added in the BmsTWO fork — what they do, how to use them, and a short
