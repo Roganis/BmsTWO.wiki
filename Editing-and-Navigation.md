@@ -1,5 +1,3 @@
-# Editing & Navigation
-
 Note-editing and navigation features added in BmsTWO. Each entry lists **what it
 does**, **how to use it**, and **how it's implemented**.
 
